@@ -1,0 +1,26 @@
+All these directories are inside assets/images/.
+
+Recommended image optimization targets:
+Image type	Suggested width	Target file size
+Hero	1600px	150–350 KB
+Manufacturing	1200px	100–250 KB
+Landscape	1200px	100–250 KB
+Category cards	800px	50–120 KB
+Featured products	1000px	80–180 KB
+
+
+
+
+Directory	Filename
+hero/	hero-natural-products.webp
+lakes/	sri-lanka-landscape.webp
+vegetables/	category-vegetables.webp
+fruits/	category-fruits.webp
+herbs/	category-herbs.webp
+flowers/	category-flowers.webp
+oils/	category-oils.webp
+herbs/	category-teas.webp
+factory/	manufacturing-facility.webp
+lakes/	company-lakes.webp
+products/	pure-nil-manel-oil.webp
+products/	dehydrated-curry-leaves.webp

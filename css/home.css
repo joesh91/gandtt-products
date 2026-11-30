@@ -1,0 +1,560 @@
+
+/* =========================================
+   GANDTT PRODUCTS
+   Homepage Styles
+========================================= */
+
+
+/* =========================================
+   01. HERO SECTION
+========================================= */
+
+.hero {
+    background-color: var(--color-cream);
+    padding-block: clamp(2rem, 5vw, 5rem);
+}
+
+.hero__inner {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: clamp(2rem, 5vw, 5rem);
+
+    min-height: 560px;
+}
+
+
+/* Hero Content */
+
+.hero__content {
+    max-width: 650px;
+}
+
+.hero__eyebrow {
+    margin-bottom: var(--space-md);
+}
+
+.hero__title {
+    font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.12;
+
+    margin-bottom: var(--space-md);
+}
+
+.hero__title-accent {
+    display: block;
+
+    color: var(--color-secondary);
+    font-style: italic;
+}
+
+.hero__description {
+    max-width: 540px;
+
+    font-size: var(--text-lg);
+    color: var(--color-text-muted);
+    line-height: 1.8;
+
+    margin-bottom: var(--space-lg);
+}
+
+
+/* Hero Buttons */
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: var(--space-sm);
+
+    margin-bottom: var(--space-lg);
+}
+
+.hero__note {
+    font-size: var(--text-sm);
+    color: var(--color-brown);
+
+    padding-top: var(--space-md);
+
+    border-top: 1px solid var(--color-border);
+}
+
+
+/* Hero Visual */
+
+.hero__visual {
+    position: relative;
+    min-width: 0;
+}
+
+.hero__image {
+    min-height: 560px;
+
+    background-color: var(--color-sage);
+
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(23, 63, 53, 0.35),
+            transparent 50%
+        ),
+        url("../assets/images/hero/hero-natural-products.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: var(--radius-lg);
+}
+
+
+/* Image Caption */
+
+.hero__image-caption {
+    position: absolute;
+
+    left: 1.5rem;
+    right: 1.5rem;
+    bottom: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 1.25rem 1.5rem;
+
+    background-color: var(--color-ivory);
+
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-md);
+}
+
+.hero__caption-label {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 600;
+
+    color: var(--color-primary);
+}
+
+.hero__caption-text {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+}
+
+
+
+/* =========================================
+   02. COMPANY STATISTICS
+========================================= */
+
+.company-stats {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    padding-block: var(--space-xl);
+}
+
+.company-stats__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: var(--space-lg);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    padding: var(--space-sm);
+}
+
+.stat-item:not(:last-child) {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-item__value {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 600;
+    line-height: 1.2;
+
+    color: var(--color-beige);
+
+    margin-bottom: var(--space-xs);
+}
+
+.stat-item__label {
+    font-size: var(--text-base);
+    font-weight: 600;
+
+    margin-bottom: 0.25rem;
+}
+
+.stat-item__description {
+    font-size: var(--text-sm);
+    color: var(--color-cream);
+    opacity: 0.85;
+}
+
+
+
+/* =========================================
+   03. COMPANY INTRODUCTION
+========================================= */
+
+.home-about {
+    background-color: var(--color-ivory);
+}
+
+.home-about__grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: clamp(2rem, 6vw, 6rem);
+}
+
+
+/* Company Visual */
+
+.home-about__visual {
+    position: relative;
+    min-width: 0;
+}
+
+.home-about__image {
+    min-height: 480px;
+
+    background-color: var(--color-sage);
+
+    background-image:
+        url("../assets/images/lakes/sri-lanka-landscape.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: var(--radius-lg);
+}
+
+
+/* Floating Company Badge */
+
+.home-about__badge {
+    position: absolute;
+
+    bottom: 1.5rem;
+    right: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 1.5rem 2rem;
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-md);
+}
+
+.home-about__badge strong {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-weight: 600;
+}
+
+.home-about__badge span {
+    font-size: var(--text-xs);
+    color: var(--color-cream);
+}
+
+
+/* Company Content */
+
+.home-about__description {
+    color: var(--color-text-muted);
+
+    margin-bottom: var(--space-sm);
+}
+
+.home-about__content .feature-list {
+    margin-bottom: var(--space-lg);
+}
+
+
+
+
+/* =========================================
+   04. PRODUCT CATEGORIES
+========================================= */
+
+.category-image--vegetables {
+    background-image:
+        url("../assets/images/vegetables/category-vegetables.webp");
+}
+
+.category-image--fruits {
+    background-image:
+        url("../assets/images/fruits/category-fruits.webp");
+}
+
+.category-image--herbs {
+    background-image:
+        url("../assets/images/herbs/category-herbs.webp");
+}
+
+.category-image--flowers {
+    background-image:
+        url("../assets/images/flowers/category-flowers.webp");
+}
+
+.category-image--oils {
+    background-image:
+        url("../assets/images/oils/category-oils.webp");
+}
+
+.category-image--teas {
+    background-image:
+        url("../assets/images/herbs/category-teas.webp");
+}
+
+.home-categories__actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: var(--space-xl);
+}
+
+/* =========================================
+   05. MANUFACTURING SECTION
+========================================= */
+
+.home-manufacturing {
+    background-color: var(--color-ivory);
+}
+
+.manufacturing-image {
+    background-image:
+        url("../assets/images/factory/manufacturing-facility.webp");
+}
+
+/* =========================================
+   06. NATURAL RESOURCES
+========================================= */
+
+.resources-image {
+    background-image:
+        url("../assets/images/lakes/company-lakes.webp");
+}
+
+.resource-highlight {
+    position: absolute;
+
+    left: 1.5rem;
+    bottom: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 1.5rem 2rem;
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-md);
+}
+
+.resource-highlight strong {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 600;
+    line-height: 1.1;
+
+    color: var(--color-beige);
+}
+
+.resource-highlight span {
+    margin-top: 0.5rem;
+
+    font-size: var(--text-sm);
+}
+
+/* =========================================
+   07. FEATURED PRODUCTS
+========================================= */
+
+.home-featured {
+    background-color: var(--color-ivory);
+}
+
+.featured-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-lg);
+
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+.featured-image--oil {
+    background-image:
+        url("../assets/images/products/pure-nil-manel-oil.webp");
+}
+
+.featured-image--curry {
+    background-image:
+        url("../assets/images/products/dehydrated-curry-leaves.webp");
+}
+
+.home-featured__actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: var(--space-xl);
+}
+
+/* =========================================
+   08. QUALITY SECTION
+========================================= */
+
+.quality-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: var(--space-md);
+}
+
+.quality-card {
+    padding: var(--space-lg);
+
+    background-color: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: var(--radius-md);
+
+    transition: background-color var(--transition-normal);
+}
+
+.quality-card:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.quality-card__number {
+    display: block;
+
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+
+    color: var(--color-sage);
+
+    margin-bottom: var(--space-sm);
+}
+
+.quality-card h3 {
+    font-size: var(--text-2xl);
+
+    margin-bottom: var(--space-sm);
+}
+
+.quality-card p {
+    font-size: var(--text-sm);
+
+    color: var(--color-cream);
+}
+
+.home-quality__actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: var(--space-xl);
+}
+
+.home-quality .btn:focus-visible {
+    outline-color: var(--color-white);
+}
+
+/* =========================================
+   09. INTERNATIONAL BUSINESS
+========================================= */
+
+.home-markets {
+    background-color: var(--color-ivory);
+}
+
+.market-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: var(--space-md);
+}
+
+.market-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: var(--space-lg) var(--space-sm);
+
+    text-align: center;
+
+    background-color: var(--color-cream);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.market-card__code {
+    display: grid;
+    place-items: center;
+
+    width: 64px;
+    height: 64px;
+
+    margin-bottom: var(--space-sm);
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    border-radius: var(--radius-full);
+
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+}
+
+.market-card h3 {
+    font-size: var(--text-xl);
+
+    margin-bottom: var(--space-xs);
+}
+
+.market-card p {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+}
+
+.home-markets__actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: var(--space-xl);
+}
