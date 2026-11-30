@@ -28,7 +28,9 @@ async function initializeFeature(name, initializer) {
 
         await initializer();
 
-        console.log(`${name} initialized successfully.`);
+        console.log(
+            `${name} initialized successfully.`
+        );
 
     } catch (error) {
 
@@ -83,7 +85,7 @@ async function initApp() {
 
             const module = await import("./gallery.js");
 
-            module.initGallery();
+            await module.initGallery();
 
         });
 
@@ -98,7 +100,7 @@ async function initApp() {
 
             const module = await import("./products.js");
 
-            module.initProducts();
+            await module.initProducts();
 
         });
 
@@ -113,7 +115,7 @@ async function initApp() {
 
             const module = await import("./product-details.js");
 
-            module.initProductDetails();
+            await module.initProductDetails();
 
         });
 
@@ -128,12 +130,61 @@ async function initApp() {
 
             const module = await import("./products.js");
 
-            module.initFeaturedProducts();
+            await module.initFeaturedProducts();
 
         });
 
     }
 
+
+    /* =====================================
+       PHASE 06 - CONTACT FORM
+    ===================================== */
+
+    if (document.getElementById("contactForm")) {
+
+        await initializeFeature("Contact form", async () => {
+
+            const module = await import("./forms.js");
+
+            await module.initContactForm();
+
+        });
+
+    }
+
+
+    /* =====================================
+       PHASE 06 - QUOTATION FORM
+    ===================================== */
+
+    if (document.getElementById("quotationForm")) {
+
+        await initializeFeature("Quotation form", async () => {
+
+            const module = await import("./forms.js");
+
+            await module.initQuotationForm();
+
+        });
+
+    }
+
+
+    /* =====================================
+       PHASE 06 - FLOATING WHATSAPP
+    ===================================== */
+
+    await initializeFeature("Floating WhatsApp", async () => {
+
+        const module = await import("./whatsapp.js");
+
+        await module.initFloatingWhatsApp();
+
+    });
+
+
+    /* Application initialization completed */
 
     console.log(
         "GandTT Products initialization completed."

@@ -1024,3 +1024,47 @@
     font-size: var(--text-xs);
     color: var(--color-text-muted);
 }
+
+
+/* ========================================
+   FLOATING WHATSAPP BUTTON
+======================================== */
+
+.floating-whatsapp {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 900;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+
+    min-height: 54px;
+    padding: 0.85rem 1.25rem;
+
+    background-color: #167443;
+    color: var(--color-white);
+
+    font-size: var(--text-sm);
+    font-weight: 600;
+
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-lg);
+
+    transition:
+        background-color var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.floating-whatsapp svg {
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+}
+
+.floating-whatsapp:hover {
+    background-color: #105C34;
+    transform: translateY(-3px);
+}

@@ -214,3 +214,42 @@
 .info-notice p {
     font-size: var(--text-sm);
 }
+
+
+
+/* ========================================
+   LEGAL INFORMATION PAGES
+======================================== */
+
+.legal-content {
+    max-width: 900px;
+    margin-inline: auto;
+}
+
+.legal-content h2 {
+    font-size: var(--text-2xl);
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-sm);
+}
+
+.legal-content h2:first-child {
+    margin-top: 0;
+}
+
+.legal-content p {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-md);
+    line-height: 1.8;
+}
+
+.legal-content address {
+    font-style: normal;
+    line-height: 1.8;
+    color: var(--color-text-muted);
+}
+
+.legal-content a {
+    color: var(--color-secondary);
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}

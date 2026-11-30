@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request a Quotation | GandTT Products</title>
+
+    <meta name="description"
+          content="Request a business quotation for dehydrated vegetables, fruits, herbs, flowers and natural oils from GandTT Products, Sri Lanka.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+    <div id="siteHeader"></div>
+
+    <main>
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb__list">
+                    <li><a href="index.html">Home</a></li>
+                    <li aria-current="page">Request a Quotation</li>
+                </ol>
+            </div>
+        </nav>
+
+        <section class="page-hero">
+            <div class="container page-hero__content">
+
+                <span class="eyebrow">
+                    International Business Inquiries
+                </span>
+
+                <h1 class="page-hero__title">
+                    Request a Quotation
+                </h1>
+
+                <p class="page-hero__description">
+                    Share your product and commercial requirements
+                    with our team to explore suitable business
+                    opportunities.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container quotation-layout">
+
+                <!-- Sidebar -->
+                <aside class="quotation-sidebar">
+
+                    <span class="eyebrow">Business Partnerships</span>
+
+                    <h2>Let's Discuss Your Requirements</h2>
+
+                    <p>
+                        GandTT Products welcomes inquiries from
+                        importers, distributors, wholesalers and
+                        other business customers.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Product availability inquiries</li>
+                        <li>Wholesale quantity requirements</li>
+                        <li>Product format discussions</li>
+                        <li>Packaging requirements</li>
+                        <li>International business inquiries</li>
+                    </ul>
+
+                    <div class="info-notice">
+                        <p>
+                            Product availability, specifications,
+                            minimum order quantities, pricing and
+                            delivery terms are subject to
+                            confirmation by our team.
+                        </p>
+                    </div>
+
+                    <p>Prefer direct communication?</p>
+
+                    <a href="https://wa.me/94769131619"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn--whatsapp btn--block">
+                        Contact via WhatsApp
+                    </a>
+
+                </aside>
+
+                <!-- Quotation Form -->
+                <div class="form-card">
+
+                    <span class="eyebrow">Quotation Inquiry</span>
+
+                    <h2>Tell Us What You Need</h2>
+
+                    <p class="form-intro">
+                        Fields marked with * are required.
+                    </p>
+
+                    <form id="quotationForm">
+
+                        <!-- Business Information -->
+                        <section class="form-section">
+
+                            <h3 class="form-section-title">
+                                01. Business Information
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+                                    <label for="quoteName">
+                                        Full Name *
+                                    </label>
+                                    <input type="text"
+                                           id="quoteName"
+                                           name="fullName"
+                                           autocomplete="name"
+                                           maxlength="100"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteCompany">
+                                        Company Name *
+                                    </label>
+                                    <input type="text"
+                                           id="quoteCompany"
+                                           name="company"
+                                           autocomplete="organization"
+                                           maxlength="150"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteEmail">
+                                        Business Email *
+                                    </label>
+                                    <input type="email"
+                                           id="quoteEmail"
+                                           name="email"
+                                           autocomplete="email"
+                                           maxlength="150"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quotePhone">
+                                        Telephone / WhatsApp
+                                    </label>
+                                    <input type="tel"
+                                           id="quotePhone"
+                                           name="phone"
+                                           autocomplete="tel"
+                                           maxlength="30">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteCountry">
+                                        Destination Country *
+                                    </label>
+                                    <input type="text"
+                                           id="quoteCountry"
+                                           name="country"
+                                           maxlength="100"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteBusinessType">
+                                        Business Type *
+                                    </label>
+
+                                    <select id="quoteBusinessType"
+                                            name="businessType"
+                                            required>
+
+                                        <option value="">
+                                            Select business type
+                                        </option>
+
+                                        <option>Importer</option>
+                                        <option>Distributor</option>
+                                        <option>Wholesaler</option>
+                                        <option>Retailer</option>
+                                        <option>Manufacturer</option>
+                                        <option>Other</option>
+
+                                    </select>
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                        <!-- Product Requirements -->
+                        <section class="form-section">
+
+                            <h3 class="form-section-title">
+                                02. Product Requirements
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+                                    <label for="quoteCategory">
+                                        Product Category *
+                                    </label>
+
+                                    <select id="quoteCategory"
+                                            name="category"
+                                            required>
+
+                                        <option value="">
+                                            Select category
+                                        </option>
+
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteProduct">
+                                        Product *
+                                    </label>
+
+                                    <select id="quoteProduct"
+                                            name="product"
+                                            required
+                                            disabled>
+
+                                        <option value="">
+                                            Select category first
+                                        </option>
+
+                                    </select>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label for="quoteFormat">
+                                        Preferred Product Format
+                                    </label>
+
+                                    <select id="quoteFormat"
+                                            name="format">
+
+                                        <option value="">
+                                            To be discussed
+                                        </option>
+
+                                    </select>
+
+                                    <p class="form-help">
+                                        Requested formats are subject
+                                        to availability confirmation.
+                                    </p>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteQuantity">
+                                        Estimated Quantity
+                                    </label>
+
+                                    <input type="number"
+                                           id="quoteQuantity"
+                                           name="quantity"
+                                           min="0.001"
+                                           max="1000000000"
+                                           step="any">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteUnit">
+                                        Quantity Unit
+                                    </label>
+
+                                    <select id="quoteUnit"
+                                            name="unit">
+
+                                        <option value="">
+                                            Select unit
+                                        </option>
+
+                                        <option value="kg">
+                                            Kilograms (kg)
+                                        </option>
+
+                                        <option value="g">
+                                            Grams (g)
+                                        </option>
+
+                                        <option value="MT">
+                                            Metric Tonnes (MT)
+                                        </option>
+
+                                        <option value="L">
+                                            Litres (L)
+                                        </option>
+
+                                        <option value="mL">
+                                            Millilitres (mL)
+                                        </option>
+
+                                        <option value="Other">
+                                            Other
+                                        </option>
+
+                                    </select>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label for="quotePackaging">
+                                        Preferred Packaging
+                                    </label>
+
+                                    <input type="text"
+                                           id="quotePackaging"
+                                           name="packaging"
+                                           maxlength="200"
+                                           placeholder="Describe your packaging requirements">
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                        <!-- Additional Requirements -->
+                        <section class="form-section">
+
+                            <h3 class="form-section-title">
+                                03. Additional Requirements
+                            </h3>
+
+                            <div class="form-group">
+
+                                <label for="quoteMessage">
+                                    Additional Information
+                                </label>
+
+                                <textarea id="quoteMessage"
+                                          name="message"
+                                          rows="6"
+                                          maxlength="2000"
+                                          placeholder="Tell us about your required specifications, delivery expectations or other products of interest."></textarea>
+
+                            </div>
+
+                        </section>
+
+                        <div class="form-consent">
+
+                            <input type="checkbox"
+                                   id="quoteConsent"
+                                   name="consent"
+                                   required>
+
+                            <label for="quoteConsent">
+                                I have read the
+                                <a href="privacy-policy.html"
+                                   target="_blank"
+                                   rel="noopener">
+                                    Privacy Policy
+                                </a>
+                                and agree to share my information
+                                for this quotation inquiry.
+                            </label>
+
+                        </div>
+
+                        <div class="form-actions">
+
+                            <button type="submit"
+                                    name="channel"
+                                    value="email"
+                                    class="btn btn--primary">
+                                Continue via Email
+                            </button>
+
+                            <button type="submit"
+                                    name="channel"
+                                    value="whatsapp"
+                                    class="btn btn--whatsapp">
+                                Continue via WhatsApp
+                            </button>
+
+                        </div>
+
+                        <p class="form-note">
+                            This is a quotation inquiry, not a
+                            confirmed order. Your selected
+                            communication application will open
+                            for review before sending.
+                        </p>
+
+                        <p id="quotationStatus"
+                           class="form-status"
+                           role="status"
+                           aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div id="siteFooter"></div>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

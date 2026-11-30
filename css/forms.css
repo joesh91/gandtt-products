@@ -1,0 +1,243 @@
+
+/* ========================================
+   CONTACT PAGE LAYOUT
+======================================== */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr)
+                           minmax(0, 1.15fr);
+    align-items: start;
+    gap: clamp(2rem, 5vw, 5rem);
+}
+
+.contact-information {
+    min-width: 0;
+}
+
+.contact-information > .section-description {
+    margin-bottom: var(--space-lg);
+}
+
+.contact-card {
+    padding-block: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.contact-card h3 {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-xs);
+}
+
+.contact-card address {
+    font-style: normal;
+    color: var(--color-text-muted);
+}
+
+.contact-card a {
+    color: var(--color-secondary);
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.contact-information > .btn {
+    margin-top: var(--space-lg);
+}
+
+
+/* ========================================
+   REUSABLE FORM CARD
+======================================== */
+
+.form-card {
+    min-width: 0;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.form-card h2 {
+    font-size: var(--text-3xl);
+    margin-bottom: var(--space-sm);
+}
+
+.form-intro {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-lg);
+}
+
+
+/* ========================================
+   FORM GRID
+======================================== */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    min-width: 0;
+}
+
+.form-group--full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--color-charcoal);
+}
+
+
+/* ========================================
+   FORM CONTROLS
+======================================== */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 0.85rem 1rem;
+    color: var(--color-charcoal);
+    background-color: var(--color-ivory);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 3px rgba(36, 91, 69, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   CONSENT AND ACTIONS
+======================================== */
+
+.form-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-block: var(--space-lg);
+}
+
+.form-consent input {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-top: 4px;
+    accent-color: var(--color-primary);
+}
+
+.form-consent label {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+}
+
+.form-consent a {
+    color: var(--color-secondary);
+    text-decoration: underline;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.form-actions .btn {
+    flex: 1;
+}
+
+.form-note {
+    margin-top: var(--space-md);
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+}
+
+.form-status {
+    margin-top: var(--space-sm);
+    font-size: var(--text-sm);
+    color: var(--color-secondary);
+}
+
+.form-status:empty {
+    display: none;
+}
+
+
+/* ========================================
+   QUOTATION PAGE
+======================================== */
+
+.quotation-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.7fr)
+                           minmax(0, 1.3fr);
+    align-items: start;
+    gap: clamp(2rem, 5vw, 4rem);
+}
+
+.quotation-sidebar {
+    padding: var(--space-lg);
+    background-color: var(--color-cream);
+    border-radius: var(--radius-lg);
+}
+
+.quotation-sidebar h2 {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-md);
+}
+
+.quotation-sidebar p {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-md);
+}
+
+.form-section-title {
+    font-size: var(--text-2xl);
+    padding-bottom: var(--space-sm);
+    margin-bottom: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.form-section + .form-section {
+    margin-top: var(--space-xl);
+}
+
+.form-help {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+}
