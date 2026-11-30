@@ -16,13 +16,21 @@
     <link rel="stylesheet" href="css/forms.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/animations.css">
+
+    <link rel="icon"
+      type="image/svg+xml"
+      href="assets/images/logo/favicon.svg">
+
+<meta name="theme-color" content="#173F35">
 </head>
 
 <body>
-
+<a href="#mainContent" class="skip-link">
+    Skip to main content
+</a>
     <div id="siteHeader"></div>
 
-    <main>
+    <main id="mainContent" tabindex="-1">
 
         <nav class="breadcrumb" aria-label="Breadcrumb">
             <div class="container">
@@ -108,7 +116,18 @@
                         Fields marked with * are required.
                     </p>
 
-                    <form id="quotationForm">
+                    <noscript>
+    <p class="info-notice">
+        JavaScript is required to prepare your inquiry.
+        Please contact us directly at
+        <a href="mailto:gandttcom@gmail.com">
+            gandttcom@gmail.com
+        </a>.
+    </p>
+</noscript>
+
+
+                    <form id="quotationForm" method="post" inert>
 
                         <!-- Business Information -->
                         <section class="form-section">
@@ -382,14 +401,16 @@
                             <button type="submit"
                                     name="channel"
                                     value="email"
-                                    class="btn btn--primary">
+                                    class="btn btn--primary"
+                                    disabled>
                                 Continue via Email
                             </button>
 
                             <button type="submit"
                                     name="channel"
                                     value="whatsapp"
-                                    class="btn btn--whatsapp">
+                                    class="btn btn--whatsapp"
+                                    disabled>
                                 Continue via WhatsApp
                             </button>
 

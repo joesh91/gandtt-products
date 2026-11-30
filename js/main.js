@@ -1,201 +1,140 @@
 
-/* =========================================
-   GANDTT PRODUCTS
-   Main Application Entry Point
-========================================= */
+/* ========================================
+   SAFE MODULE INITIALIZATION
+======================================== */
 
-import {
-    loadSharedComponents
-} from "./components.js";
-
-import {
-    initNavigation
-} from "./navigation.js";
-
-import {
-    updateCopyrightYear,
-    setActiveNavigation
-} from "./utilities.js";
-
-
-/* =========================================
-   SAFE FEATURE INITIALIZATION
-========================================= */
-
-async function initializeFeature(name, initializer) {
+async function safeInit(modulePath, functionName) {
 
     try {
 
-        await initializer();
+        const module = await import(modulePath);
 
-        console.log(
-            `${name} initialized successfully.`
-        );
+        const initializer = module[functionName];
+
+        if (typeof initializer !== "function") {
+
+            throw new Error(
+                `Missing function: ${functionName}`
+            );
+        }
+
+        await initializer();
 
     } catch (error) {
 
         console.error(
-            `${name} initialization failed:`,
+            `[GandTT] Failed to initialize ${functionName}:`,
             error
         );
-
     }
-
 }
 
 
-/* =========================================
-   INITIALIZE APPLICATION
-========================================= */
+/* ========================================
+   APPLICATION INITIALIZATION
+======================================== */
 
 async function initApp() {
 
+    // Shared components must load first
+    await safeInit(
+        "./components.js",
+        "loadSharedComponents"
+    );
 
-    /* Load shared website components first */
+    // Shared navigation
+    await safeInit(
+        "./navigation.js",
+        "initNavigation"
+    );
 
-    await initializeFeature(
-        "Shared components",
-        loadSharedComponents
+    await safeInit(
+        "./utilities.js",
+        "setActiveNavigation"
+    );
+
+    await safeInit(
+        "./utilities.js",
+        "updateCopyrightYear"
     );
 
 
-    /* Initialize global functionality */
-
-    await initializeFeature(
-        "Navigation",
-        initNavigation
-    );
-
-    await initializeFeature(
-        "Active navigation",
-        setActiveNavigation
-    );
-
-    await initializeFeature(
-        "Copyright year",
-        updateCopyrightYear
-    );
-
-
-    /* Initialize gallery only when required */
-
-    if (document.getElementById("galleryGrid")) {
-
-        await initializeFeature("Gallery", async () => {
-
-            const module = await import("./gallery.js");
-
-            await module.initGallery();
-
-        });
-
-    }
-
-
-    /* Initialize product catalogue */
-
+    // Product catalogue
     if (document.getElementById("productGrid")) {
 
-        await initializeFeature("Product catalogue", async () => {
-
-            const module = await import("./products.js");
-
-            await module.initProducts();
-
-        });
-
+        await safeInit(
+            "./products.js",
+            "initProducts"
+        );
     }
 
 
-    /* Initialize product details */
-
+    // Product details
     if (document.getElementById("productDetail")) {
 
-        await initializeFeature("Product details", async () => {
-
-            const module = await import("./product-details.js");
-
-            await module.initProductDetails();
-
-        });
-
+        await safeInit(
+            "./product-details.js",
+            "initProductDetails"
+        );
     }
 
 
-    /* Initialize homepage featured products */
-
+    // Homepage featured products
     if (document.getElementById("featuredProducts")) {
 
-        await initializeFeature("Featured products", async () => {
-
-            const module = await import("./products.js");
-
-            await module.initFeaturedProducts();
-
-        });
-
+        await safeInit(
+            "./products.js",
+            "initFeaturedProducts"
+        );
     }
 
 
-    /* =====================================
-       PHASE 06 - CONTACT FORM
-    ===================================== */
+    // Gallery
+    if (document.getElementById("galleryGrid")) {
 
+        await safeInit(
+            "./gallery.js",
+            "initGallery"
+        );
+    }
+
+
+    // Contact form
     if (document.getElementById("contactForm")) {
 
-        await initializeFeature("Contact form", async () => {
-
-            const module = await import("./forms.js");
-
-            await module.initContactForm();
-
-        });
-
+        await safeInit(
+            "./forms.js",
+            "initContactForm"
+        );
     }
 
 
-    /* =====================================
-       PHASE 06 - QUOTATION FORM
-    ===================================== */
-
+    // Quotation form
     if (document.getElementById("quotationForm")) {
 
-        await initializeFeature("Quotation form", async () => {
-
-            const module = await import("./forms.js");
-
-            await module.initQuotationForm();
-
-        });
-
+        await safeInit(
+            "./forms.js",
+            "initQuotationForm"
+        );
     }
 
 
-    /* =====================================
-       PHASE 06 - FLOATING WHATSAPP
-    ===================================== */
-
-    await initializeFeature("Floating WhatsApp", async () => {
-
-        const module = await import("./whatsapp.js");
-
-        await module.initFloatingWhatsApp();
-
-    });
-
-
-    /* Application initialization completed */
-
-    console.log(
-        "GandTT Products initialization completed."
+    // Global WhatsApp button
+    await safeInit(
+        "./whatsapp.js",
+        "initFloatingWhatsApp"
     );
 
+    console.log(
+        "[GandTT] Application initialization finished. " +
+        "Check the console for any feature errors."
+    );
 }
 
 
-/* =========================================
-   WAIT FOR DOCUMENT
-========================================= */
+/* ========================================
+   START APPLICATION
+======================================== */
 
 if (document.readyState === "loading") {
 
@@ -207,5 +146,4 @@ if (document.readyState === "loading") {
 } else {
 
     initApp();
-
 }

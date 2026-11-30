@@ -45,6 +45,7 @@ export function createProductCard(product) {
                 src="${escapeHTML(product.images[0])}"
                 alt="${name}"
                 loading="lazy"
+                decoding="async"
                 class="product-card__image">
 
             <div class="product-image-placeholder hidden">

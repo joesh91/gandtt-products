@@ -179,6 +179,7 @@ export function initContactForm() {
             status
         );
     });
+      enableForm(form); // NEW LINE
 }
 
 
@@ -515,4 +516,18 @@ export function initQuotationForm() {
     populateCategories();
 
     applyURLSelection();
+
+    enableForm(form); // NEW LINE
+}
+
+function enableForm(form) {
+
+    form.querySelectorAll(
+        'button[type="submit"]'
+    ).forEach(button => {
+
+        button.disabled = false;
+    });
+
+    form.removeAttribute("inert");
 }
