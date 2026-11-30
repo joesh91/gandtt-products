@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore GandTT Products' range of dehydrated vegetables, fruits, herbs, flowers and natural oils from Sri Lanka.">
+
+    <title>Product Catalogue | GandTT Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+</head>
+
+<body>
+
+    <div id="siteHeader"></div>
+
+
+    <main id="mainContent">
+
+
+        <!-- Breadcrumb -->
+
+        <nav class="breadcrumb"
+             aria-label="Breadcrumb">
+
+            <div class="container">
+
+                <ol class="breadcrumb__list">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li aria-current="page">
+                        Products
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </nav>
+
+
+        <!-- Page Hero -->
+
+        <section class="page-hero">
+
+            <div class="container page-hero__content">
+
+                <span class="eyebrow">
+                    Our Product Portfolio
+                </span>
+
+                <h1 class="page-hero__title">
+                    Discover Our Natural Products
+                </h1>
+
+                <p class="page-hero__description">
+
+                    Explore our range of Sri Lankan
+                    agricultural and botanical ingredients
+                    for international business requirements.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Product Catalogue -->
+
+        <section class="section">
+
+            <div class="container">
+
+
+                <!-- Filter Panel -->
+
+                <div class="catalogue-filters">
+
+
+                    <div class="filter-field filter-field--search">
+
+                        <label for="productSearch">
+                            Search Products
+                        </label>
+
+                        <input type="search"
+                               id="productSearch"
+                               placeholder="Search by product name...">
+
+                    </div>
+
+
+                    <div class="filter-field">
+
+                        <label for="categoryFilter">
+                            Category
+                        </label>
+
+                        <select id="categoryFilter">
+
+                            <option value="all">
+                                All Categories
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-field">
+
+                        <label for="formFilter">
+                            Product Form
+                        </label>
+
+                        <select id="formFilter">
+
+                            <option value="all">
+                                All Forms
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-field">
+
+                        <label for="sortFilter">
+                            Sort Products
+                        </label>
+
+                        <select id="sortFilter">
+
+                            <option value="default">
+                                Default Order
+                            </option>
+
+                            <option value="name-asc">
+                                Name: A - Z
+                            </option>
+
+                            <option value="name-desc">
+                                Name: Z - A
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Result Information -->
+
+                <div class="catalogue-toolbar">
+
+                    <p id="productCount"
+                       role="status"
+                       aria-live="polite">
+                    </p>
+
+                    <button type="button"
+                            id="resetFilters"
+                            class="btn btn--outline btn--sm">
+
+                        Reset Filters
+
+                    </button>
+
+                </div>
+
+
+                <!-- Dynamic Product Grid -->
+
+                <div class="product-grid"
+                     id="productGrid">
+                </div>
+
+
+                <!-- Empty State -->
+
+                <div id="productEmpty"
+                     class="product-empty hidden">
+
+                    <h2>No matching products</h2>
+
+                    <p id="productEmptyMessage">
+
+                        Try another search or change
+                        your selected filters.
+
+                    </p>
+
+                    <a href="quotation.html"
+                       class="btn btn--primary">
+
+                        Discuss Your Requirements
+
+                    </a>
+
+                </div>
+
+
+                <noscript>
+
+                    <p>
+
+                        Please enable JavaScript to
+                        explore our product catalogue,
+                        or contact gandttcom@gmail.com.
+
+                    </p>
+
+                </noscript>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <div id="siteFooter"></div>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+
+</html>

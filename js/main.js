@@ -4,29 +4,147 @@
    Main Application Entry Point
 ========================================= */
 
-import { initNavigation } from "./navigation.js";
+import {
+    loadSharedComponents
+} from "./components.js";
 
-import { updateCopyrightYear } from "./utilities.js";
+import {
+    initNavigation
+} from "./navigation.js";
+
+import {
+    updateCopyrightYear,
+    setActiveNavigation
+} from "./utilities.js";
 
 
-function initApp() {
+/* =========================================
+   SAFE FEATURE INITIALIZATION
+========================================= */
 
-    // Initialize responsive navigation
+async function initializeFeature(name, initializer) {
 
-    initNavigation();
+    try {
+
+        await initializer();
+
+        console.log(`${name} initialized successfully.`);
+
+    } catch (error) {
+
+        console.error(
+            `${name} initialization failed:`,
+            error
+        );
+
+    }
+
+}
 
 
-    // Update footer copyright year
+/* =========================================
+   INITIALIZE APPLICATION
+========================================= */
 
-    updateCopyrightYear();
+async function initApp() {
+
+
+    /* Load shared website components first */
+
+    await initializeFeature(
+        "Shared components",
+        loadSharedComponents
+    );
+
+
+    /* Initialize global functionality */
+
+    await initializeFeature(
+        "Navigation",
+        initNavigation
+    );
+
+    await initializeFeature(
+        "Active navigation",
+        setActiveNavigation
+    );
+
+    await initializeFeature(
+        "Copyright year",
+        updateCopyrightYear
+    );
+
+
+    /* Initialize gallery only when required */
+
+    if (document.getElementById("galleryGrid")) {
+
+        await initializeFeature("Gallery", async () => {
+
+            const module = await import("./gallery.js");
+
+            module.initGallery();
+
+        });
+
+    }
+
+
+    /* Initialize product catalogue */
+
+    if (document.getElementById("productGrid")) {
+
+        await initializeFeature("Product catalogue", async () => {
+
+            const module = await import("./products.js");
+
+            module.initProducts();
+
+        });
+
+    }
+
+
+    /* Initialize product details */
+
+    if (document.getElementById("productDetail")) {
+
+        await initializeFeature("Product details", async () => {
+
+            const module = await import("./product-details.js");
+
+            module.initProductDetails();
+
+        });
+
+    }
+
+
+    /* Initialize homepage featured products */
+
+    if (document.getElementById("featuredProducts")) {
+
+        await initializeFeature("Featured products", async () => {
+
+            const module = await import("./products.js");
+
+            module.initFeaturedProducts();
+
+        });
+
+    }
 
 
     console.log(
-        "GandTT Products initialized successfully."
+        "GandTT Products initialization completed."
     );
 
 }
 
+
+/* =========================================
+   WAIT FOR DOCUMENT
+========================================= */
 
 if (document.readyState === "loading") {
 

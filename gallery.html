@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+      content="Explore photographs of GandTT Products' manufacturing, natural resources and product portfolio.">
+
+    <title>Gallery | GandTT Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/gallery.css">
+
+</head>
+
+<body>
+
+    <!-- Shared Header -->
+
+    <div id="siteHeader"></div>
+
+
+    <main id="mainContent">
+
+
+        <!-- Update gallery -->
+
+        <nav class="breadcrumb"
+             aria-label="Breadcrumb">
+
+            <div class="container">
+
+                <ol class="breadcrumb__list">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li aria-current="page">
+                        Gallery
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </nav>
+
+
+        <!-- Page Hero -->
+
+
+<section class="page-hero">
+
+    <div class="container page-hero__content">
+
+        <span class="eyebrow">
+            Our Gallery
+        </span>
+
+        <h1 class="page-hero__title">
+            Explore GandTT Products
+        </h1>
+
+        <p class="page-hero__description">
+
+            Discover our manufacturing,
+            natural resources and products
+            through photographs.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading section-heading--center">
+
+            <span class="eyebrow">
+                A Closer Look
+            </span>
+
+            <h2 class="section-title">
+                Our Photo Gallery
+            </h2>
+
+        </div>
+
+
+        <!-- Gallery Filters -->
+
+        <div class="gallery-filters"
+             role="group"
+             aria-label="Filter gallery photographs">
+
+            <button type="button"
+                    class="gallery-filter active"
+                    data-filter="all"
+                    aria-pressed="true">
+
+                All
+
+            </button>
+
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="manufacturing"
+                    aria-pressed="false">
+
+                Manufacturing
+
+            </button>
+
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="resources"
+                    aria-pressed="false">
+
+                Natural Resources
+
+            </button>
+
+            <button type="button"
+                    class="gallery-filter"
+                    data-filter="products"
+                    aria-pressed="false">
+
+                Products
+
+            </button>
+
+        </div>
+
+
+        <!-- Gallery Images -->
+
+        <div class="gallery-grid" id="galleryGrid">
+
+
+            <button type="button"
+                    class="gallery-item"
+                    data-category="manufacturing">
+
+                <img src="assets/images/factory/manufacturing-facility.webp"
+                     alt="Manufacturing facility"
+                     loading="lazy">
+
+                <span class="gallery-item__caption">
+                    Manufacturing Facility
+                </span>
+
+            </button>
+
+
+            <button type="button"
+                    class="gallery-item"
+                    data-category="resources">
+
+                <img src="assets/images/lakes/company-lakes.webp"
+                     alt="Company-owned lake"
+                     loading="lazy">
+
+                <span class="gallery-item__caption">
+                    Company-owned Lakes
+                </span>
+
+            </button>
+
+
+            <button type="button"
+                    class="gallery-item"
+                    data-category="products">
+
+                <img src="assets/images/products/pure-nil-manel-oil.webp"
+                     alt="Pure Nil Manel Oil"
+                     loading="lazy">
+
+                <span class="gallery-item__caption">
+                    Pure Nil Manel Oil
+                </span>
+
+            </button>
+
+
+            <button type="button"
+                    class="gallery-item"
+                    data-category="products">
+
+                <img src="assets/images/products/dehydrated-curry-leaves.webp"
+                     alt="Dehydrated Curry Leaves"
+                     loading="lazy">
+
+                <span class="gallery-item__caption">
+                    Dehydrated Curry Leaves
+                </span>
+
+            </button>
+
+
+            <button type="button"
+                    class="gallery-item"
+                    data-category="products">
+
+                <img src="assets/images/fruits/category-fruits.webp"
+                     alt="Dehydrated fruit products"
+                     loading="lazy">
+
+                <span class="gallery-item__caption">
+                    Dehydrated Fruits
+                </span>
+
+            </button>
+
+
+            <button type="button"
+                    class="gallery-item"
+                    data-category="products">
+
+                <img src="assets/images/flowers/category-flowers.webp"
+                     alt="Natural floral ingredients"
+                     loading="lazy">
+
+                <span class="gallery-item__caption">
+                    Floral Products
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <p id="galleryEmpty"
+           class="text-center hidden"
+           role="status">
+
+            No photographs are available
+            in this category.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+        <!-- Business Inquiry CTA -->
+
+        <section class="section business-cta">
+
+            <div class="container business-cta__inner">
+
+                <div class="business-cta__content">
+
+                    <span class="eyebrow">
+                        Let's Work Together
+                    </span>
+
+                    <h2 class="section-title">
+                        Discuss Your Business Requirements
+                    </h2>
+
+                    <p class="section-description">
+
+                        Contact GandTT Products for
+                        product information and quotations.
+
+                    </p>
+
+                </div>
+
+                <div class="business-cta__actions">
+
+                    <a href="quotation.html"
+                       class="btn btn--primary">
+
+                        Request a Quotation &rarr;
+
+                    </a>
+
+                    <a href="https://wa.me/94769131619"
+                       class="btn btn--whatsapp"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Contact via WhatsApp
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- Gallery Lightbox -->
+
+<dialog class="gallery-lightbox"
+        id="galleryLightbox"
+        aria-label="Gallery image viewer">
+
+    <div class="lightbox__content">
+
+        <button type="button"
+                class="lightbox__close"
+                id="lightboxClose"
+                aria-label="Close image viewer">
+
+            &times;
+
+        </button>
+
+
+        <button type="button"
+                class="lightbox__previous"
+                id="lightboxPrevious"
+                aria-label="Previous photograph">
+
+            &#10094;
+
+        </button>
+
+
+        <img id="lightboxImage"
+             alt="">
+
+
+        <button type="button"
+                class="lightbox__next"
+                id="lightboxNext"
+                aria-label="Next photograph">
+
+            &#10095;
+
+        </button>
+
+
+        <p id="lightboxCaption"
+           class="lightbox__caption"
+           aria-live="polite">
+
+        </p>
+
+    </div>
+
+</dialog>
+
+
+    <!-- Shared Footer -->
+
+    <div id="siteFooter"></div>
+
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+
+</html>

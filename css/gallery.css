@@ -1,0 +1,216 @@
+
+/* =========================================
+   GANDTT PRODUCTS
+   Gallery Components
+========================================= */
+
+
+/* Gallery Filters */
+
+.gallery-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: var(--space-xs);
+
+    margin-bottom: var(--space-xl);
+}
+
+.gallery-filter {
+    padding: 0.7rem 1.2rem;
+
+    background-color: var(--color-cream);
+    color: var(--color-primary);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+
+    font-size: var(--text-sm);
+    font-weight: 500;
+
+    transition:
+        background-color var(--transition-normal),
+        color var(--transition-normal);
+}
+
+.gallery-filter:hover,
+.gallery-filter.active {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+
+/* Gallery Grid */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: var(--space-md);
+}
+
+.gallery-item {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 3;
+
+    background-color: var(--color-beige);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+
+    text-align: left;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform var(--transition-slow);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item__caption {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: var(--space-md);
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.85)
+    );
+
+    color: var(--color-white);
+
+    font-size: var(--text-sm);
+    font-weight: 600;
+}
+
+
+/* Lightbox Dialog */
+
+.gallery-lightbox {
+    position: fixed;
+
+    inset: 0;
+
+    width: min(92vw, 1100px);
+    max-width: none;
+
+    max-height: 92vh;
+
+    margin: auto;
+    padding: 0;
+
+    background-color: #17201C;
+
+    color: var(--color-white);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    overflow: auto;
+}
+
+.gallery-lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox__content {
+    position: relative;
+
+    padding: 3rem;
+}
+
+#lightboxImage {
+    width: 100%;
+
+    max-height: 70vh;
+
+    object-fit: contain;
+
+    margin-inline: auto;
+}
+
+.lightbox__caption {
+    margin-top: var(--space-sm);
+
+    text-align: center;
+
+    color: var(--color-cream);
+}
+
+
+/* Lightbox Controls */
+
+.lightbox__close,
+.lightbox__previous,
+.lightbox__next {
+    position: absolute;
+
+    z-index: 2;
+
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    background-color: rgba(0, 0, 0, 0.65);
+    color: var(--color-white);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-full);
+
+    font-size: var(--text-xl);
+}
+
+.lightbox__close {
+    top: 0.5rem;
+    right: 0.5rem;
+}
+
+.lightbox__previous {
+    top: 50%;
+    left: 0.5rem;
+
+    transform: translateY(-50%);
+}
+
+.lightbox__next {
+    top: 50%;
+    right: 0.5rem;
+
+    transform: translateY(-50%);
+}
+
+.gallery-lightbox button:focus-visible {
+    outline-color: var(--color-white);
+}
+
+.gallery-lightbox button:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}

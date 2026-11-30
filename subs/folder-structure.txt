@@ -24,3 +24,26 @@ factory/	manufacturing-facility.webp
 lakes/	company-lakes.webp
 products/	pure-nil-manel-oil.webp
 products/	dehydrated-curry-leaves.webp
+
+Page metadata reference
+Page	HTML title
+About	About Us | GandTT Products
+Manufacturing	Manufacturing Capabilities | GandTT Products
+Resources	Natural Resources | GandTT Products
+Quality	Quality & Certifications | GandTT Products
+Markets	International Business | GandTT Products
+Gallery	Gallery | GandTT Products
+
+
+
+
+assets/images/products/
+├── small-onion.webp
+├── tomato.webp
+├── carrot.webp
+├── garlic.webp
+├── mango.webp
+├── tjc-mango.webp
+├── nil-manel.webp
+├── pure-nil-manel-oil.webp
+└── dehydrated-curry-leaves.webp
