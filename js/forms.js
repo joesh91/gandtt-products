@@ -10,7 +10,7 @@ import {
 } from "./whatsapp.js";
 
 
-const BUSINESS_EMAIL = "gandttcom@gmail.com";
+const BUSINESS_EMAIL = "info@gandttproducts.lk";
 
 
 /* ========================================
@@ -110,7 +110,7 @@ function openInquiry(channel, subject, message, status) {
 
         status.textContent =
             "Review and send the inquiry in your email application. " +
-            "If it does not open, contact gandttcom@gmail.com directly.";
+            "If it does not open, contact info@gandttproducts.lk directly.";
 
         window.location.href = url;
     }

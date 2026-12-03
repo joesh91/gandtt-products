@@ -88,7 +88,7 @@ Country: Sri Lanka
 
 Manufacturing Facility: Weerawila, Lunugamwehera
 
-Email: gandttcom@gmail.com
+Email: info@gandttproducts.lk
 
 Telephone and WhatsApp: +94 76 913 1619
 

@@ -47,3 +47,59 @@ assets/images/products/
 ├── nil-manel.webp
 ├── pure-nil-manel-oil.webp
 └── dehydrated-curry-leaves.webp
+
+
+
+gandttproducts
+
+
+No.	Product	Resolution
+01	Small Onion	1024 × 1024
+02	Tomato	1024 × 1024
+03	Carrot	1024 × 1024
+04	Beetroot	1024 × 1024
+05	Garlic	1024 × 1024
+06	Ginger	1024 × 1024
+07	Green Jackfruit	1024 × 1024
+08	Ripe Jackfruit	1024 × 1024
+09	Cassava	1024 × 1024
+10	Bell Pepper / Sweet Paprika	1024 × 1024
+11	Sri Lankan Rathu Miris Chilli	1024 × 1024
+12	Sri Lankan M1 Hybrid Chilli	1024 × 1024
+13	Lotus Root	1024 × 1024
+14	Breadfruit	1024 × 1024
+15	Banana Blossom	1024 × 1024
+
+B. Fruits — 6 products
+No.	Product	Resolution
+16	Sri Lankan Pineapple	1024 × 1024
+17	Mango	1024 × 1024
+18	TJC Mango	1024 × 1024
+19	Watermelon	1024 × 1024
+20	Banana	1024 × 1024
+21	Red Lady Papaya	1024 × 1024
+
+C. Herbs — 9 products
+No.	Product	Resolution
+22	Heen Bovitiya	1024 × 1024
+23	Tebu	1024 × 1024
+24	Gotukola	1024 × 1024
+25	Dehydrated Curry Leaves	1024 × 1024
+26	Pandan Leaves	1024 × 1024
+27	Yaki Naran	1024 × 1024
+28	Cinnamon	1024 × 1024
+29	Lunuwila	1024 × 1024
+30	Mint Leaves	1024 × 1024
+
+D. Flowers — 6 products
+No.	Product	Resolution
+31	Nil Manel	1024 × 1024
+32	Nil Katarolu	1024 × 1024
+33	Moringa	1024 × 1024
+34	Heen Bovitiya	1024 × 1024
+35	Tebu	1024 × 1024
+36	Yaki Naran	1024 × 1024
+
+E. Natural Oils — 1 product
+No.	Product	Resolution
+37	Pure Nil Manel Oil	1024 × 1024
