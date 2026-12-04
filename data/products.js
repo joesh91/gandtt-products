@@ -158,105 +158,150 @@ export const products = [
         id: "small-onion",
         name: "Small Onion",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/small-onion.webp"
+    ]
     }),
 
     createProduct({
         id: "tomato",
         name: "Tomato",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/tomato.webp"
+    ]
     }),
 
     createProduct({
         id: "carrot",
         name: "Carrot",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/carrot.webp"
+    ]
     }),
 
     createProduct({
         id: "beetroot",
         name: "Beetroot",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/beetroot.webp"
+    ]
     }),
 
     createProduct({
         id: "garlic",
         name: "Garlic",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/garlic.webp"
+    ]
     }),
 
     createProduct({
         id: "ginger",
         name: "Ginger",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/ginger.webp"
+    ]
     }),
 
     createProduct({
         id: "green-jackfruit",
         name: "Green Jackfruit",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/green-jackfruit.webp"
+    ]
     }),
 
     createProduct({
         id: "ripe-jackfruit",
         name: "Ripe Jackfruit",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/ripe-jackfruit.webp"
+    ]
     }),
 
     createProduct({
         id: "cassava",
         name: "Cassava",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/cassava.webp"
+    ]
     }),
 
     createProduct({
         id: "bell-pepper",
         name: "Bell Pepper (Sweet Paprika)",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/bell-pepper.webp"
+    ]
     }),
 
     createProduct({
         id: "rathu-miris-chilli",
         name: "Sri Lankan Rathu Miris Chilli",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/rathu-miris-chili.webp"
+    ]
     }),
 
     createProduct({
         id: "m1-hybrid-chilli",
         name: "Sri Lankan M1 Hybrid Chilli",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/m1-hybrid-chili.webp"
+    ]
     }),
 
     createProduct({
         id: "lotus-root",
         name: "Lotus Root",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/lotus-root.webp"
+    ]
     }),
 
     createProduct({
         id: "breadfruit",
         name: "Breadfruit",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/breadfruit.webp"
+    ]
     }),
 
     createProduct({
         id: "banana-blossom",
         name: "Banana Blossom",
         category: "vegetables",
-        forms: vegetableForms
+        forms: vegetableForms,
+        images: [
+        "assets/images/products/banana-blossom.webp"
+    ]
     }),
 
 
@@ -268,42 +313,60 @@ export const products = [
         id: "sri-lankan-pineapple",
         name: "Sri Lankan Pineapple",
         category: "fruits",
-        forms: fruitForms
+        forms: fruitForms,
+        images: [
+        "assets/images/products/pine-apple.webp"
+    ]
     }),
 
     createProduct({
         id: "mango",
         name: "Mango",
         category: "fruits",
-        forms: fruitForms
+        forms: fruitForms,
+        images: [
+        "assets/images/products/mango.webp"
+    ]
     }),
 
     createProduct({
         id: "tjc-mango",
         name: "TJC Mango",
         category: "fruits",
-        forms: fruitForms
+        forms: fruitForms,
+        images: [
+        "assets/images/products/tjc-mango.webp"
+    ]
     }),
 
     createProduct({
         id: "watermelon",
         name: "Watermelon",
         category: "fruits",
-        forms: fruitForms
+        forms: fruitForms,
+        images: [
+        "assets/images/products/watermelon.webp"
+    ]
     }),
 
     createProduct({
         id: "banana",
         name: "Banana",
         category: "fruits",
-        forms: fruitForms
+        forms: fruitForms,
+        images: [
+        "assets/images/products/banana.webp"
+    ]
     }),
 
     createProduct({
         id: "red-lady-papaya",
         name: "Red Lady Papaya",
         category: "fruits",
-        forms: fruitForms
+        forms: fruitForms,
+        images: [
+        "assets/images/products/red-lady-papaya.webp"
+    ]
     }),
 
 
@@ -315,21 +378,30 @@ export const products = [
         id: "heen-bovitiya-herb",
         name: "Heen Bovitiya",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/heen-bovitiya-herb.webp"
+        ]
     }),
 
     createProduct({
         id: "tebu-herb",
         name: "Tebu",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/tebu-herb.webp"
+        ]
     }),
 
     createProduct({
         id: "gotukola",
         name: "Gotukola",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/gotukola.webp"
+        ]
     }),
 
     createProduct({
@@ -361,35 +433,50 @@ export const products = [
         id: "pandan-leaves",
         name: "Pandan Leaves",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/pandan-leaves.webp"
+        ]
     }),
 
     createProduct({
         id: "yaki-naran-herb",
         name: "Yaki Naran",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/yaki-naran-herb.webp"
+        ]
     }),
 
     createProduct({
         id: "cinnamon",
         name: "Cinnamon",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/cinnamon.webp"
+        ]
     }),
 
     createProduct({
         id: "lunuwila",
         name: "Lunuwila",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/lunuwila.webp"
+        ]
     }),
 
     createProduct({
         id: "mint-leaves",
         name: "Mint Leaves",
         category: "herbs",
-        forms: herbForms
+        forms: herbForms,
+        images: [
+            "assets/images/products/mint-leaves.webp"
+        ]
     }),
 
 
@@ -401,42 +488,60 @@ export const products = [
         id: "nil-manel",
         name: "Nil Manel",
         category: "flowers",
-        forms: flowerForms
+        forms: flowerForms,
+        images: [
+            "assets/images/products/nil-manel.webp"
+        ]
     }),
 
     createProduct({
         id: "nil-katarolu",
         name: "Nil Katarolu",
         category: "flowers",
-        forms: flowerForms
+        forms: flowerForms,
+        images: [
+            "assets/images/products/nil-katarolu.webp"
+        ]
     }),
 
     createProduct({
         id: "moringa-flower",
         name: "Moringa Flower",
         category: "flowers",
-        forms: flowerForms
+        forms: flowerForms,
+        images: [
+            "assets/images/products/moringa-flower.webp"
+        ]
     }),
 
     createProduct({
         id: "heen-bovitiya-flower",
         name: "Heen Bovitiya Flower",
         category: "flowers",
-        forms: flowerForms
+        forms: flowerForms,
+        images: [
+            "assets/images/products/heen-bovitiya-flower.webp"
+        ]
     }),
 
     createProduct({
         id: "tebu-flower",
         name: "Tebu Flower",
         category: "flowers",
-        forms: flowerForms
+        forms: flowerForms,
+        images: [
+            "assets/images/products/tebu-flower.webp"
+        ]
     }),
 
     createProduct({
         id: "yaki-naran-flower",
         name: "Yaki Naran Flower",
         category: "flowers",
-        forms: flowerForms
+        forms: flowerForms,
+        images: [
+            "assets/images/products/yaki-naran-flower.webp"
+        ]
     }),
 
 
