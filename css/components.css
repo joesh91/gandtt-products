@@ -997,21 +997,16 @@
 }
 
 .market-card__flag {
-    display: grid;
-    place-items: center;
-
     width: 64px;
-    height: 64px;
+    height: 43px;
 
     margin-bottom: var(--space-sm);
 
     background-color: var(--color-white);
     border: 1px solid var(--color-border);
-
-    border-radius: var(--radius-full);
-
-    font-size: 2.5rem;
-    line-height: 1;
+    border-radius: var(--radius-sm);
+    object-fit: contain;
+    box-shadow: var(--shadow-sm);
 }
 
 .market-card h3 {
